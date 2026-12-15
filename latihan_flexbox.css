@@ -1,0 +1,59 @@
+/* grid 4 desktop
+grid 3 tablet
+grid 1 hp */
+
+/* child nya bebas minimal empat */
+#container {
+  height: 450px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: 1fr;
+  gap: 10px;
+  display: flex;
+}
+
+#container > .sepatu {
+  background-color: yellow;
+}
+.sepatu-1,
+.sepatu-2,
+.sepatu-3,
+.sepatu-4 {
+  /* display: flex; */
+  flex-direction: column;
+}
+img {
+  justify-content: center;
+}
+.judul {
+  justify-content: center;
+  align-items: center;
+}
+
+.price {
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 1024px) {
+  /* #container {
+    grid-template-areas: 
+    "satu dua tiga"
+    "empat empat empat";
+  }
+  .sepatu-1 {
+    grid-area: satu;
+  }
+    .sepatu-2 {
+    grid-area: dua;
+  }
+    .sepatu-3 {
+    grid-area: tiga;
+  }
+    .sepatu-4 {
+    grid-area: empat;
+  } */
+   #container {
+    grid-column: 1/5;
+   }
+}
