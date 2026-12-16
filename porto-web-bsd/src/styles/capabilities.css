@@ -1,0 +1,35 @@
+.cap-intro {
+  max-width: 720px;
+  margin: 16px auto 0;
+  font-style: italic;
+}
+.cap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.cap-card {
+  background: var(--gray);
+  padding: 32px;
+  box-shadow: 5px 5px 0 #e4e4e4;
+}
+.cap-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 24px;
+}
+.cap-card ul {
+  list-style: none;
+}
+.cap-card li {
+  padding-left: 24px;
+  text-indent: -24px;
+  margin-bottom: 8px;
+}
+.cap-card li::before {
+  content: "— ";
+}
+@media (max-width: 768px) {
+  .cap-grid {
+    grid-template-columns: 1fr;
+  }
+}

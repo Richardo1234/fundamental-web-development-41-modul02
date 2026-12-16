@@ -1,0 +1,30 @@
+.hero-section {
+  padding: 64px 0;
+  background: var(--yellow);
+}
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.hero-image {
+  width: min(360px, 100%);
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 8px solid #fff;
+}
+.hero-badge {
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+.hero-title {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  margin-top: 8px;
+}
+@media (max-width: 768px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}

@@ -1,0 +1,30 @@
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+.profile-title {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+.profile-text,
+.profile-details {
+  font-size: 0.95rem;
+  line-height: 2;
+}
+.profile-photo {
+  width: min(285px, 100%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  margin: 48px auto 0;
+}
+.profile-details dt {
+  font-weight: 700;
+}
+@media (max-width: 768px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}

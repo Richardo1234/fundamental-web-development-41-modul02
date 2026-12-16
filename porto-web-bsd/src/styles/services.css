@@ -1,0 +1,47 @@
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+.service-card {
+  background: var(--yellow);
+  padding: 28px 28px 56px;
+}
+.service-number {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 20px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  background: #fff;
+  font:
+    500 2.2rem "Oswald",
+    sans-serif;
+}
+.service-card p {
+  font-size: 0.85rem;
+  font-style: italic;
+  margin: 16px 0;
+}
+.service-card a {
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  border-bottom: 2px solid #555;
+}
+.service-credit {
+  text-align: center;
+  margin-top: 32px;
+}
+@media (max-width: 900px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 500px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+}
