@@ -1,7 +1,32 @@
-.idea-section { background: var(--yellow); text-align: center; }
-.idea-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
-.idea-content { max-width: 360px; margin: 0 auto; }
-.idea-content p { margin-bottom: 24px; }
-.idea-content .idea-lead { font: 500 1.25rem/1.4 "Oswald", sans-serif; letter-spacing: 1px; }
-.idea-image { margin: 0 auto; width: min(295px, 100%); }
-@media (max-width: 768px) { .idea-grid { grid-template-columns: 1fr; } }
+.idea-section {
+  background: var(--yellow);
+  text-align: center;
+}
+.idea-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.idea-content {
+  max-width: 360px;
+  margin: 0 auto;
+}
+.idea-content p {
+  margin-bottom: 24px;
+}
+.idea-content .idea-lead {
+  font:
+    500 1.25rem/1.4 "Oswald",
+    sans-serif;
+  letter-spacing: 1px;
+}
+.idea-image {
+  margin: 0 auto;
+  width: min(295px, 100%);
+}
+@media (max-width: 768px) {
+  .idea-grid {
+    grid-template-columns: 1fr;
+  }
+}
